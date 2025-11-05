@@ -1,0 +1,4 @@
+settest
+*.o
+*.dSYM
+core

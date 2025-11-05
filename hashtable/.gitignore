@@ -1,0 +1,4 @@
+hashtabletest
+*.o
+*.dSYM
+core

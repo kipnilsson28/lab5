@@ -1,0 +1,4 @@
+counterstest
+*.o
+*.dSYM
+core

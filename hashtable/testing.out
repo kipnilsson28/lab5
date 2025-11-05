@@ -1,0 +1,42 @@
+gcc -Wall -pedantic -std=c11 -ggdb -I../lib -I../set   -c -o hashtabletest.o hashtabletest.c
+gcc -Wall -pedantic -std=c11 -ggdb -I../lib -I../set   -c -o hashtable.o hashtable.c
+gcc -Wall -pedantic -std=c11 -ggdb -I../lib -I../set   -c -o hash.o hash.c
+gcc -Wall -pedantic -std=c11 -ggdb -I../lib -I../set hashtabletest.o hashtable.o hash.o ../set/set.o ../lib/mem.o -lm -o hashtabletest
+./hashtabletest
+Testing hashtable_new...
+
+Testing hashtable_insert...
+Inserting apple...
+Inserting banana...
+Inserting cherry...
+Inserting more items...
+
+Testing duplicate insertion (should fail)...
+Correctly rejected duplicate key
+
+Testing hashtable_print:
+0: {}
+1: {}
+2: {}
+3: {}
+4: {(fruit1:apple),}
+5: {}
+6: {(fruit4:date),}
+7: {}
+8: {(fruit5:elderberry),}
+9: {(fruit3:cherry),(fruit2:banana),}
+
+
+Testing hashtable_find...
+Found fruit2: banana
+Found fruit5: elderberry
+Correctly returned NULL for missing key
+
+Testing hashtable_iterate...
+Total items: 5
+
+Testing with NULL parameters...
+
+Testing hashtable_delete...
+
+All tests passed!
